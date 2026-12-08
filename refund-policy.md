@@ -1,11 +1,11 @@
-# Refund Policy for WontLetYou
+# Refund Policy for godmorning
 
 **Effective Date:** April 18, 2026  
 **Last Updated:** April 18, 2026
 
 ## 7-Day Refund Policy
 
-We want you to be satisfied with WontLetYou. If you're not happy with your purchase, we offer a **7-day no-questions-asked refund policy**.
+We want you to be satisfied with godmorning. If you're not happy with your purchase, we offer a **7-day no-questions-asked refund policy**.
 
 ## How to Request a Refund
 
@@ -15,7 +15,7 @@ Since all payments are processed through Apple App Store (iOS) or Google Play St
 
 1. Visit Apple's Report a Problem page: https://reportaproblem.apple.com
 2. Sign in with your Apple ID
-3. Find your WontLetYou purchase
+3. Find your godmorning purchase
 4. Select "Request a Refund"
 5. Choose your reason and submit
 
@@ -25,7 +25,7 @@ Alternatively, contact Apple Support: https://support.apple.com/billing
 
 1. Go to https://support.google.com/googleplay/answer/2479637
 2. Follow Google's refund request instructions
-3. Or open Google Play Store → Menu → Account → Purchase History → Find WontLetYou → Request a Refund
+3. Or open Google Play Store → Menu → Account → Purchase History → Find godmorning → Request a Refund
 
 ## Refund Eligibility
 
@@ -42,8 +42,8 @@ Alternatively, contact Apple Support: https://support.apple.com/billing
 
 If you simply want to cancel your subscription (without a refund), you can do so at any time:
 
-- **iOS:** Settings → [Your Name] → Subscriptions → WontLetYou → Cancel Subscription
-- **Android:** Google Play Store → Menu → Subscriptions → WontLetYou → Cancel Subscription
+- **iOS:** Settings → [Your Name] → Subscriptions → godmorning → Cancel Subscription
+- **Android:** Google Play Store → Menu → Subscriptions → godmorning → Cancel Subscription
 
 **Canceling stops future charges** but does not refund the current billing period. You retain access until the end of the paid period.
 
@@ -56,13 +56,13 @@ If you simply want to cancel your subscription (without a refund), you can do so
 
 ## Exceptions
 
-In rare cases, we may offer refunds outside the 7-day window at our discretion (e.g., technical issues preventing App use). Contact us at wontletyousupport@gmail.com to discuss.
+In rare cases, we may offer refunds outside the 7-day window at our discretion (e.g., technical issues preventing App use). Contact us at godmorningsupport@gmail.com to discuss.
 
 ## Contact Us
 
 For questions about refunds or billing:
 
-**Email:** wontletyousupport@gmail.com  
+**Email:** godmorningsupport@gmail.com  
 **Address:** 4121 8th Avenue, APT 2R, Brooklyn, NY 11232
 
 ---

@@ -1,14 +1,14 @@
-# Terms of Service for WontLetYou
+# Terms of Service for godmorning
 
 **Effective Date:** April 18, 2026  
 **Last Updated:** April 18, 2026
 
 ## Agreement to Terms
 
-By downloading, installing, or using WontLetYou (the "App"), you agree to be bound by these Terms of Service ("Terms"). If you do not agree, do not use the App.
+By downloading, installing, or using godmorning (the "App"), you agree to be bound by these Terms of Service ("Terms"). If you do not agree, do not use the App.
 
-**Contact:** wontletyousupport@gmail.com  
-**Business Address:** 4121 8th Avenue, APT 2R, Brooklyn, NY 11232
+**Contact:** godmorningsupport@gmail.com  
+**Business Address:** 4121 8th Avenue,Brooklyn, NY 11232
 
 ## Eligibility
 
@@ -40,7 +40,7 @@ You agree to use the App only for lawful purposes. You may not:
 
 ### Subscription Terms
 
-WontLetYou offers paid subscriptions with the following terms:
+godmorning offers paid subscriptions with the following terms:
 
 - **Billing Periods:** Monthly or yearly (auto-renewing)
 - **Payment:** Processed through Apple In-App Purchase (iOS) or Google Play Billing (Android)
@@ -51,8 +51,8 @@ WontLetYou offers paid subscriptions with the following terms:
 
 To cancel or manage your subscription:
 
-- **iOS:** Settings → [Your Name] → Subscriptions → WontLetYou
-- **Android:** Google Play Store → Menu → Subscriptions → WontLetYou
+- **iOS:** Settings → [Your Name] → Subscriptions → godmorning
+- **Android:** Google Play Store → Menu → Subscriptions → godmorning
 
 ### Free Trial (If Applicable)
 
@@ -77,7 +77,7 @@ You may cancel your subscription at any time. Cancellation stops future charges 
 
 ### Our Rights
 
-The App, including all content, features, design, code, and trademarks, is owned by WontLetYou and protected by copyright, trademark, and other intellectual property laws. You may not copy, modify, distribute, or reverse-engineer the App.
+The App, including all content, features, design, code, and trademarks, is owned by godmorning and protected by copyright, trademark, and other intellectual property laws. You may not copy, modify, distribute, or reverse-engineer the App.
 
 ### Your Content
 
@@ -110,7 +110,7 @@ THE APP IS PROVIDED "AS IS" WITHOUT WARRANTIES OF ANY KIND, EXPRESS OR IMPLIED, 
 
 ### Limitation of Liability
 
-TO THE MAXIMUM EXTENT PERMITTED BY LAW, WONTLETYOU SHALL NOT BE LIABLE FOR ANY INDIRECT, INCIDENTAL, SPECIAL, CONSEQUENTIAL, OR PUNITIVE DAMAGES, OR ANY LOSS OF PROFITS, DATA, OR GOODWILL, ARISING FROM YOUR USE OF THE APP, EVEN IF WE HAVE BEEN ADVISED OF THE POSSIBILITY OF SUCH DAMAGES.
+TO THE MAXIMUM EXTENT PERMITTED BY LAW, godmorning SHALL NOT BE LIABLE FOR ANY INDIRECT, INCIDENTAL, SPECIAL, CONSEQUENTIAL, OR PUNITIVE DAMAGES, OR ANY LOSS OF PROFITS, DATA, OR GOODWILL, ARISING FROM YOUR USE OF THE APP, EVEN IF WE HAVE BEEN ADVISED OF THE POSSIBILITY OF SUCH DAMAGES.
 
 IN NO EVENT SHALL OUR TOTAL LIABILITY EXCEED THE AMOUNT YOU PAID FOR THE APP IN THE 12 MONTHS PRECEDING THE CLAIM (OR $100 IF YOU USED THE APP FOR FREE).
 
@@ -120,7 +120,7 @@ Some jurisdictions do not allow exclusions or limitations of liability, so the a
 
 ## Indemnification
 
-You agree to indemnify and hold harmless WontLetYou, its affiliates, and employees from any claims, damages, or expenses (including legal fees) arising from:
+You agree to indemnify and hold harmless godmorning, its affiliates, and employees from any claims, damages, or expenses (including legal fees) arising from:
 
 - Your use of the App
 - Your violation of these Terms
@@ -131,7 +131,7 @@ You agree to indemnify and hold harmless WontLetYou, its affiliates, and employe
 
 ### By You
 
-You may stop using the App at any time. To delete your account and data, use the in-app settings or contact wontletyousupport@gmail.com.
+You may stop using the App at any time. To delete your account and data, use the in-app settings or contact godmorningsupport@gmail.com.
 
 ### By Us
 
@@ -153,17 +153,17 @@ These Terms are governed by the laws of the State of New York, United States, wi
 
 ### Dispute Resolution
 
-If a dispute arises, you agree to first contact us at wontletyousupport@gmail.com to attempt informal resolution. If we cannot resolve the dispute within 30 days, either party may pursue legal remedies.
+If a dispute arises, you agree to first contact us at godmorningsupport@gmail.com to attempt informal resolution. If we cannot resolve the dispute within 30 days, either party may pursue legal remedies.
 
 ### Arbitration (Optional)
 
-For disputes not resolved informally, we may require binding arbitration under the rules of the American Arbitration Association. You and WontLetYou agree to arbitrate on an individual basis, not as a class action.
+For disputes not resolved informally, we may require binding arbitration under the rules of the American Arbitration Association. You and godmorning agree to arbitrate on an individual basis, not as a class action.
 
-**You have the right to opt out of arbitration** by emailing wontletyousupport@gmail.com within 30 days of accepting these Terms.
+**You have the right to opt out of arbitration** by emailing godmorningsupport@gmail.com within 30 days of accepting these Terms.
 
 ## Miscellaneous
 
-- **Entire Agreement:** These Terms, along with our Privacy Policy and Refund Policy, constitute the entire agreement between you and WontLetYou
+- **Entire Agreement:** These Terms, along with our Privacy Policy and Refund Policy, constitute the entire agreement between you and godmorning
 - **Severability:** If any provision is found unenforceable, the remaining provisions remain in effect
 - **Waiver:** Our failure to enforce any right does not constitute a waiver of that right
 - **Assignment:** You may not assign these Terms. We may assign them to an affiliate or successor
@@ -172,9 +172,9 @@ For disputes not resolved informally, we may require binding arbitration under t
 
 For questions about these Terms:
 
-**Email:** wontletyousupport@gmail.com  
+**Email:** godmorningsupport@gmail.com  
 **Address:** 4121 8th Avenue, APT 2R, Brooklyn, NY 11232
 
 ---
 
-**By using WontLetYou, you acknowledge that you have read, understood, and agree to be bound by these Terms of Service.**
+**By using godmorning, you acknowledge that you have read, understood, and agree to be bound by these Terms of Service.**

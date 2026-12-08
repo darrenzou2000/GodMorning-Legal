@@ -1,13 +1,13 @@
-# Privacy Policy for WontLetYou
+# Privacy Policy for God Morning
 
-**Effective Date:** April 18, 2026  
-**Last Updated:** April 18, 2026
+**Effective Date:** December 8, 2026  
+**Last Updated:** December 8, 2026
 
 ## Introduction
 
-WontLetYou ("we," "our," or "us") respects your privacy. This Privacy Policy explains how we collect, use, share, and protect your information when you use our mobile application (the "App").
+God Morning ("we," "our," or "us") respects your privacy. This Privacy Policy explains what information we collect, how we use it, and how we protect it when you use our mobile application (the "App").
 
-**Contact:** If you have questions about this Privacy Policy, contact us at wontletyousupport@gmail.com
+**Contact:** godmorningsupport@gmail.com
 
 **Business Address:** 4121 8th Avenue, APT 2R, Brooklyn, NY 11232
 
@@ -15,83 +15,68 @@ WontLetYou ("we," "our," or "us") respects your privacy. This Privacy Policy exp
 
 ### Information You Provide
 
-- **Account Information (Optional):** If you choose to create an account, we collect your email address and name
-- **User Content:** All goals, tasks, photos, notes, and other data you input into the App
-- **Payment Information:** Processed through Apple App Store and Google Play Store (we do not store payment details)
+- **Profile Picture (Optional):** If you choose to add a profile picture, we store it so the App can display it for you. This is the only personal content the App asks you to provide.
+- **Payment Information:** Supporter subscriptions are processed by the Apple App Store and Google Play Store. We do not receive or store your payment details.
 
 ### Automatically Collected Information
 
-- **Device Information:** Device type, operating system, timezone, unique device identifiers
-- **Usage Data:** How you interact with the App, features used, session duration
-- **Analytics:** Built-in analytics to improve App performance and user experience
+- **Device Information:** Device type, operating system, timezone, and device identifiers.
+- **Usage Data:** How you use the App, such as features used and session duration.
+- **Analytics:** Built-in analytics to improve App performance and user experience.
 
 ### Children Under 13
 
-The App is intended for users 13 years and older. We do not knowingly collect personal information from children under 13. If we discover we have collected information from a child under 13, we will delete it immediately. Parents who believe we may have collected information from a child under 13 should contact us at wontletyousupport@gmail.com.
+The App is intended for users 13 years and older. We do not knowingly collect personal information from children under 13. If we learn that we have, we will delete it promptly. Parents who believe a child under 13 has provided information should contact us at godmorningsupport@gmail.com.
 
 ## How We Use Your Information
 
 We use your information to:
 
 - Provide, maintain, and improve the App
-- Process your subscription and manage your account (if created)
-- Suggest goals and verify photos using AI services (see Third-Party Services below)
-- Analyze usage patterns to enhance user experience
+- Display your profile picture in the App
+- Process supporter subscriptions
+- Analyze usage patterns to improve the experience
 - Communicate with you about updates, support, and service-related notices
 - Detect and prevent fraud or technical issues
 
-## Third-Party Services
+## How We Share Your Information
 
-We share limited data with third-party services to provide specific features:
+We do not sell your information, and we do not use your profile picture for advertising. We do not use AI services to process your data.
 
-### AI Services (OpenAI and Anthropic)
-
-When you use goal suggestions or photo verification features, we send relevant data (your input text, photos, and context) to OpenAI and/or Anthropic's AI services. These services process the data to generate suggestions or verify photos. We use Anthropic as a backup service for reliability.
-
-**What this means:** Your goals, photos, and related inputs may be processed by these AI providers. We recommend not including sensitive personal information in goals or photos.
-
-**Their policies:**
-- OpenAI Privacy Policy: https://openai.com/privacy
-- Anthropic Privacy Policy: https://www.anthropic.com/privacy
-
-### Payment Processors
-
-All payments are processed through Apple In-App Purchase (iOS) and Google Play Billing (Android). We do not have access to your payment card details. Refer to Apple's and Google's privacy policies for how they handle payment information.
-
-### Analytics
-
-We use built-in analytics to track how users interact with the App. This helps us identify bugs, understand which features are popular, and improve the overall experience.
+- **Payment Processors:** Payments are handled by Apple In-App Purchase (iOS) and Google Play Billing (Android). See Apple's and Google's privacy policies for how they handle payment information.
+- **Analytics:** Usage and device data is used to find bugs and understand which features are popular.
+- **Legal Requirements:** We may disclose information if required by law.
 
 ## Data Retention
 
-- **Active Accounts:** We retain your data as long as your account is active or as needed to provide services
-- **Deleted Accounts:** If you delete your account, we will delete your personal data within 30 days, except where retention is required by law
-- **Anonymous Analytics:** We may retain anonymized usage data indefinitely for analytics
+- **Profile Picture:** Kept while you use the App, and deleted when you remove it or delete your data.
+- **Deleted Data:** If you ask us to delete your data, we will delete it within 30 days, except where retention is required by law.
+- **Anonymous Analytics:** We may retain anonymized usage data indefinitely.
 
 ## Your Rights
 
 You have the right to:
 
 - **Access:** Request a copy of the data we have about you
-- **Correction:** Update or correct your information through the App or by contacting us
-- **Deletion:** Delete your account and associated data through the App settings or by emailing wontletyousupport@gmail.com
-- **Opt-Out:** Disable analytics or AI features through App settings (note: some features may not work without AI processing)
+- **Correction:** Update your information in the App or by contacting us
+- **Deletion:** Remove your profile picture in the App, or request deletion of your data by emailing godmorningsupport@gmail.com
+- **Opt-Out:** Disable analytics through App settings
 
 ## Data Security
 
-We implement industry-standard security measures to protect your information, including encryption in transit and at rest. However, no method of transmission over the internet is 100% secure. We cannot guarantee absolute security but take reasonable precautions to protect your data.
+We use industry-standard security measures to protect your information, including encryption in transit and at rest. No method of transmission over the internet is 100% secure, so we cannot guarantee absolute security, but we take reasonable precautions.
 
 ## International Users
 
-WontLetYou is based in the United States. If you access the App from outside the U.S., your data may be transferred to, stored, and processed in the United States. By using the App, you consent to this transfer.
+God Morning is based in the United States. If you use the App from outside the U.S., your data may be transferred to, stored, and processed in the United States. By using the App, you consent to this transfer.
 
 ## Changes to This Policy
 
-We may update this Privacy Policy from time to time. We will notify you of significant changes by posting the new policy in the App or via email (if you have an account). Continued use of the App after changes constitutes acceptance of the updated policy.
+We may update this Privacy Policy from time to time. We will notify you of significant changes by posting the new policy in the App. Continued use of the App after changes means you accept the updated policy.
 
 ## Contact Us
 
-For questions, concerns, or requests regarding your privacy:
+For questions, concerns, or requests about your privacy:
 
-**Email:** wontletyousupport@gmail.com  
+**Email:** godmorningsupport@gmail.com  
 **Address:** 4121 8th Avenue, APT 2R, Brooklyn, NY 11232
